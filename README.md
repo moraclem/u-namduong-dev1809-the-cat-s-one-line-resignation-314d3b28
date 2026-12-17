@@ -1,6 +1,8 @@
 # Scent Documentation, Destroyed Without Consulting Legal
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![make.fun · u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/moraclem/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/moraclem/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
 Entry for [The Cat's One-Line Resignation Letter](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28).
 
@@ -15,9 +17,10 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` (stdlib only) asserts the line is at most 25 words and
-1-200 UTF-8 characters, writes it to `/output/entry.txt`, and prints
-the line with its character and word count.
+`main.py` uses only the standard library. It checks the line stays
+within 25 words and 1-200 UTF-8 characters, writes it to
+`/output/entry.txt`, and prints it back with the counts so the gate
+result is visible at a glance.
 
 ## Why this angle
 
